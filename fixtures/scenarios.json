@@ -1,0 +1,38 @@
+[
+  {
+    "seed": 42,
+    "steps": 96,
+    "policy": {
+      "households": 48,
+      "capacity": 1,
+      "stagger": 1
+    }
+  },
+  {
+    "seed": 42,
+    "steps": 96,
+    "policy": {
+      "households": 48,
+      "capacity": 4,
+      "stagger": 1
+    }
+  },
+  {
+    "seed": 42,
+    "steps": 96,
+    "policy": {
+      "households": 48,
+      "capacity": 1,
+      "stagger": 12
+    }
+  },
+  {
+    "seed": 7,
+    "steps": 48,
+    "policy": {
+      "households": 1,
+      "capacity": 2,
+      "stagger": 1
+    }
+  }
+]
